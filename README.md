@@ -12,12 +12,11 @@ data-science-portfolio/
 ├── index.html            # Single-page portfolio (the GitHub Pages site)
 ├── README.md
 ├── .nojekyll             # Disable Jekyll processing for plain static HTML
-└── assets/
-    ├── data-fieldnotes.png
-    ├── house_boxplot.png
-    ├── house_regplot.png
-    ├── insurance_smoker.png
-    └── auto_sales.png
+├── data-fieldnotes.png
+├── house_boxplot.png
+├── house_regplot.png
+├── insurance_smoker.png
+└── auto_sales.png
 ```
 
 ## Project repositories linked from this site
